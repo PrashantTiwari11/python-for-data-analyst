@@ -134,3 +134,4 @@ Q7.What is operator precedence?
 30. What are Exception Groups in Python?
 31. What is a Context Manager in Python?
 32. What are unit tests in Python?
+33. Python Global Interpreter Lock (GIL)?
