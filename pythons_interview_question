@@ -135,3 +135,4 @@ Q7.What is operator precedence?
 31. What is a Context Manager in Python?
 32. What are unit tests in Python?
 33. Python Global Interpreter Lock (GIL)?
+34. What is the difference between Threading and Multiprocessing in Python?
