@@ -136,3 +136,4 @@ Q7.What is operator precedence?
 32. What are unit tests in Python?
 33. Python Global Interpreter Lock (GIL)?
 34. What is the difference between Threading and Multiprocessing in Python?
+35. What are async and await in Python?
